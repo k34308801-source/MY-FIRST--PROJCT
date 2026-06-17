@@ -1,0 +1,17 @@
+<!DOCTY html>
+<html>
+<head>
+<title> اول مشروع لي </title>
+<style>
+{body
+back ground-color:reg;}
+{button border-radius:10px;}
+</styie>
+</head>
+</head>
+<body>
+<h1>مرحب بكم في اول موقع لي </h1>
+<p> محتوى صفحتى يتحدث عن صفحات الويب </p>
+<button> محتوي الصفحه</button>
+</body>
+</html>
